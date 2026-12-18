@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Product Search Button agrega un botón de búsqueda a las tarjetas de producto en tiendas en línea. Compara precios entre supermercados, marketplaces, servicios de entrega y más con un solo clic.">
+  <meta name="description" content="Busca este producto en Google, Rappi, Uber Eats, Amazon y más en dos clics, sin copiar ni pegar.">
   <meta property="og:title" content="Product Search Button">
   <meta property="og:description" content="Busca cualquier producto en las tiendas que elijas, directamente desde la tarjeta del producto.">
   <meta property="og:image" content="https://gic.mx/product-search-button/Screenshot1280x800.jpg">
@@ -36,7 +36,7 @@
     .btn-secondary:hover { border-color: var(--accent); color: var(--accent); }
 
     .video-wrapper { position: relative; max-width: 720px; margin: 0 auto; border-radius: 12px; overflow: hidden; aspect-ratio: 16 / 9; background: #000; }
-    .video-wrapper iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+    .video-wrapper video { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: contain; }
 
     .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; margin-top: 32px; }
     .step { text-align: center; padding: 24px 16px; }
@@ -86,7 +86,7 @@
     <section class="hero">
       <img class="hero-logo" src="logo128.png" alt="Product Search Button" width="72" height="72" loading="eager">
       <h1>Product Search Button</h1>
-      <p class="tagline">Agrega un botón de búsqueda a cada tarjeta de producto. Compara precios entre tiendas, marketplaces y servicios de entrega con un solo clic.</p>
+      <p class="tagline">Busca este producto en Google, Rappi, Uber Eats, Amazon y más en dos clics, sin copiar ni pegar.</p>
       <div class="hero-ctas">
         <a class="btn btn-primary" href="#download">Obtener Extensión</a>
         <a class="btn btn-secondary" href="#demo">Ver Demo</a>
@@ -95,20 +95,22 @@
 
     <section id="demo">
       <h2>Míralo en acción</h2>
-      <p class="subtitle">Descubre cómo Product Search Button te ayuda a encontrar el mejor precio en tus tiendas favoritas.</p>
+      <p class="subtitle">En la tarjeta de un producto, un clic abre el menú y otro te lleva a una tienda con la búsqueda ya activa.</p>
       <div class="video-wrapper">
-        <iframe src="https://www.youtube-nocookie.com/embed/_xd4oTb6Eds" title="Product Search Button demo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        <video controls preload="metadata" title="Product Search Button demo">
+          <source src="https://pub-5323b373c35244f7844ca4445522669a.r2.dev/demo-voiced.mp4" type="video/mp4">
+        </video>
       </div>
     </section>
 
     <section id="how-it-works">
       <h2>Cómo funciona</h2>
-      <p class="subtitle">Tres pasos sencillos para empezar a comparar precios entre tiendas.</p>
+      <p class="subtitle">Abre el menú desde la tarjeta y elige dónde buscar el producto.</p>
       <div class="steps">
         <div class="step">
           <div class="step-num">1</div>
           <h3>Instala la extensión</h3>
-          <p>Agrega Product Search Button a tu navegador desde Chrome Web Store, Firefox Add-ons o Edge Add-ons.</p>
+          <p>Instala Product Search Button desde Chrome Web Store.</p>
         </div>
         <div class="step">
           <div class="step-num">2</div>
@@ -117,8 +119,8 @@
         </div>
         <div class="step">
           <div class="step-num">3</div>
-          <h3>Haz clic en el botón de búsqueda</h3>
-          <p>Aparece un botón de búsqueda en cada producto. Al hacer clic, busca ese producto en marketplaces, supermercados y sitios de ofertas.</p>
+          <h3>Busca en dos clics</h3>
+          <p>Un clic abre el menú; otro te lleva a la tienda con la búsqueda del producto ya activa.</p>
         </div>
       </div>
     </section>
@@ -134,8 +136,8 @@
         </div>
         <div class="feature">
           <div class="feature-icon">🎯</div>
-          <h3>Búsqueda en un clic</h3>
-          <p>Busca el mismo producto en Google, Perplexity, marketplaces, supermercados o sitios de ofertas con un solo clic.</p>
+          <h3>Búsqueda rápida</h3>
+          <p>Abre búsquedas del producto en Google, Rappi, Uber Eats, Amazon y otros destinos compatibles.</p>
         </div>
         <div class="feature">
           <div class="feature-icon">⚙️</div>
@@ -215,15 +217,15 @@
 
     <section id="download">
       <h2>Descarga Product Search Button</h2>
-      <p class="subtitle">Próximamente disponible en la tienda de extensiones de tu navegador.</p>
+      <p class="subtitle">Disponible para Chrome.</p>
       <div class="download-cards">
-        <div class="download-card coming-soon">
+        <a class="download-card" href="https://chromewebstore.google.com/detail/product-search-button/abdcgmjpaabohhmjkaagefiihlepnlcj" target="_blank" rel="noopener">
           <span class="icon">🟢</span>
           <div>
             <span class="name">Chrome</span>
-            <span class="status">Próximamente</span>
+            <span class="status">Instalar desde Chrome Web Store</span>
           </div>
-        </div>
+        </a>
         <div class="download-card coming-soon">
           <span class="icon">🦊</span>
           <div>
